@@ -1,0 +1,14 @@
+{
+  "dependencies": {
+    "express": "^5.2.1"
+  },
+  "name": "task-list-server",
+  "version": "1.0.0",
+  "main": "app.js",
+  "description": "Task list server built with Express",
+  "license": "MIT",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "node --watch app.js"
+  }
+}
