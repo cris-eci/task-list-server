@@ -1,28 +1,11 @@
 const express = require("express");
+const taskStore = require("./task-store.js");
 
 const app = express();
 const PORT = 3000;
 
-const tasks = [
-  {
-    id: 123456,
-    isCompleted: false,
-    description: "Walk the dog",
-  },
-  {
-    id: 123457,
-    isCompleted: true,
-    description: "Buy groceries",
-  },
-  {
-    id: 123458,
-    isCompleted: false,
-    description: "Finish the Express assignment",
-  },
-];
-
 app.get("/tasks", (req, res) => {
-  res.json(tasks);
+  res.json(taskStore.all());
 });
 
 app.listen(PORT, () => {
