@@ -1,12 +1,10 @@
 const express = require("express");
-const taskStore = require("./task-store.js");
+const listViewRouter = require("./list-view-router.js");
 
 const app = express();
 const PORT = 3000;
 
-app.get("/tasks", (req, res) => {
-  res.json(taskStore.all());
-});
+app.use("/tasks", listViewRouter);
 
 app.listen(PORT, () => {
   console.log(`Task list server listening on http://localhost:${PORT}`);
